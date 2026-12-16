@@ -1,34 +1,71 @@
-# Ed Apps prototype
+# Ed Apps
 
-A first working prototype of a district app with two modules:
+One dashboard for every score a district already has. Ed Apps pulls MAP Growth, Star, i-Ready, mCLASS (DIBELS 8) and Amira results, plus the SIS roster, into one uncluttered view for teachers and admins.
 
-- **K-6 math screening**: a short, read-aloud, no-timer screener whose wrong answers point to specific misconceptions.
-- **6-12 reading support**: a teen-friendly reading check, reader profiles that explain *why* a student struggles, and supports for content-area teachers.
+This repo has two parts:
 
-Both feed one **teacher dashboard** built around "what do I do this week?" before any data.
+- **The data dashboard** (the product we sell, at `/`): sign-in, roster and assessment imports with student matching, a teacher class view, student score timelines, a school overview, a data status page and an access log.
+- **The original prototype** (at `/prototype`): K-6 math screener, 6-12 reading check, text support and an MTSS dashboard, all on synthetic data.
 
-> **All data is synthetic.** Every student, teacher, school and score is generated from a fixed seed. There is no real student data, no sign-in and no privacy setup yet. Don't load real student data into this prototype.
+## Run the demo
 
-## Run it
-
-Requires Node 20 or newer.
+Requires Node 22.5 or newer.
 
 ```bash
 npm install
 npm run dev        # API on :3001, web app on http://localhost:5173 (hot reload)
+# or
+npm run demo       # build once and serve everything on http://localhost:3001
 ```
 
-Or build once and serve everything from one port:
+Both load a **made-up sample district** (Oak Elementary and Ridge Middle, 135 students, fall results from all five programs) and turn on demo sign-in, where you pick a person to sign in as. Try:
 
-```bash
-npm start          # http://localhost:3001
+1. **Wei Chen (teacher):** goes straight to Grade 3. Every program side by side, with filters for *below benchmark on any test* and *tests disagree*. Click a student for their full timeline.
+2. **Marcus Bell (principal):** the school overview, by grade and test.
+3. **Dana Ortiz (district admin):** the Data page. Upload the winter files from `sample-data/winter/` to try the import review: each file has a row or two that won't match on its own.
+
+Data is in memory unless `DATA_DIR` is set. Regenerate the sample files with `npm run sample-files`.
+
+**Never use demo sign-in or sample data with real students.** To run a pilot, see [docs/deploy-ubuntu.md](docs/deploy-ubuntu.md) and [docs/privacy-and-security.md](docs/privacy-and-security.md).
+
+## How data gets in
+
+| Source | File | How it's matched |
+| --- | --- | --- |
+| Roster | OneRoster CSV (orgs, users, classes, enrollments, demographics) from the SIS or ClassLink | Defines students, staff, classes |
+| MAP Growth | Comprehensive or Combined Data File from the Data Export Scheduler | State ID, then student ID, then name plus birth date or grade |
+| Star | Star data export | Same |
+| i-Ready | Diagnostic results export | Same |
+| mCLASS | DIBELS 8 benchmark export | Same |
+| Amira | Benchmark export | Same |
+
+The program is detected from the column names. Each field can be re-mapped on the review screen, and the mapping is remembered. Rows matched by hand teach the app that program's student ID for next time. Column names for mCLASS and Amira are best guesses until we see a real district export.
+
+Levels (on track, some risk, high risk) use each program's own benchmark label where the file has one (Star benchmark categories, i-Ready relative placement, DIBELS composite levels). Otherwise they use national percentile: below 20th is high risk, below 40th is some risk. Scores are never converted between programs.
+
+## Project layout (data dashboard)
+
+```
+shared/connect.ts               Types shared by server and client
+server/src/connect/
+  db.ts                         SQLite schema (Node's built-in node:sqlite)
+  auth.ts                       Google/Microsoft sign-in, sessions, roles
+  roster.ts                     OneRoster CSV import
+  sources.ts                    Per-program column aliases, detection, level rules
+  imports.ts                    Upload, match, review, commit
+  views.ts                      Class view, student profile, overview, data status (all scoped by role)
+  routes.ts                     /api/v1 routes
+  sampleData.ts                 Sample district generator
+client/src/connect/             Dashboard pages
+deploy/, Dockerfile             Ubuntu server setup
+sample-data/                    Sample export files
 ```
 
-Other commands: `npm test` (server tests), `npm run typecheck`.
+# The original prototype
 
-Data lives in memory and resets when the server restarts (or `POST /api/reset`).
+## A five-minute demo of the prototype
 
-## A five-minute demo
+Open `/prototype`.
 
 1. **Dashboard as Mr. Chen (Grade 3).** Use the teacher menu at the top right to switch roles. Start with *This week*: screening progress, students not responding to intervention, flagged students with no group, and family reports due. The compliance tracker shows an example state rule pack.
 2. **Open a flagged student.** The profile shows the next step first, then skill scores (fall marker vs. winter), the misconceptions behind wrong answers in plain words, attendance and minutes (fidelity), and a progress graph with goal and trend lines.

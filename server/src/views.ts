@@ -251,7 +251,7 @@ export function buildDashboard(db: Db, teacherId: string, section?: string): Das
       kind: 'screening',
       title: `Winter screening: ${done} of ${rows.length} done`,
       detail: `${missing.length} student${missing.length === 1 ? '' : 's'} left. The window closes ${fmt(WINTER_WINDOW.closes)}.`,
-      cta: subject === 'math' ? { label: 'Launch math screener', to: `/math?teacher=${t.id}` } : { label: 'Launch reading check', to: `/reading?teacher=${t.id}` },
+      cta: subject === 'math' ? { label: 'Launch math screener', to: `/prototype/math?teacher=${t.id}` } : { label: 'Launch reading check', to: `/prototype/reading?teacher=${t.id}` },
     });
   }
   if (flags.length) {

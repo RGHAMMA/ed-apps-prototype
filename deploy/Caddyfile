@@ -1,0 +1,6 @@
+# Caddy gets and renews the HTTPS certificate automatically.
+# Replace the host name, then: sudo cp deploy/Caddyfile /etc/caddy/Caddyfile && sudo systemctl reload caddy
+edapps.example-district.org {
+	encode gzip
+	reverse_proxy 127.0.0.1:3001
+}

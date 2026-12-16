@@ -1,0 +1,61 @@
+School Name,Student Last Name,Student First Name,Student Primary ID,State ID,Assessment Grade,Assessment,Benchmark Period,Client Date,Composite Score,Composite Level,LNF,PSF,NWF-CLS,ORF
+Oak Elementary (sample),Gonzalez,Liam,204007,S88000131,K,DIBELS 8th Edition,BOY,2026-09-17,285,Below Benchmark,20,15,8,
+Oak Elementary (sample),Ortiz,Rafael,204014,S88000262,K,DIBELS 8th Edition,BOY,2026-09-16,391,Above Benchmark,43,38,37,
+Oak Elementary (sample),Evans,Ava,204021,S88000393,K,DIBELS 8th Edition,BOY,2026-09-13,321,At Benchmark,28,23,18,
+Oak Elementary (sample),Brooks,Tariq,204028,S88000524,K,DIBELS 8th Edition,BOY,2026-09-12,356,At Benchmark,36,31,27,
+Oak Elementary (sample),Martin,Riley,204035,S88000655,K,DIBELS 8th Edition,BOY,2026-09-11,342,At Benchmark,33,28,23,
+Oak Elementary (sample),White,Camila,204042,S88000786,K,DIBELS 8th Edition,BOY,2026-09-11,361,At Benchmark,37,32,28,
+Oak Elementary (sample),Johnson,Sofia,204049,S88000917,K,DIBELS 8th Edition,BOY,2026-09-16,310,At Benchmark,26,21,15,
+Oak Elementary (sample),Ahmed,Samuel,204056,S88001048,K,DIBELS 8th Edition,BOY,2026-09-11,222,Well Below Benchmark,7,2,0,
+Oak Elementary (sample),Baker,Luna,204063,S88001179,K,DIBELS 8th Edition,BOY,2026-09-17,373,Above Benchmark,39,34,32,
+Oak Elementary (sample),Adams,Priya,204070,S88001310,K,DIBELS 8th Edition,BOY,2026-09-10,333,At Benchmark,31,26,21,
+Oak Elementary (sample),Tran,Sara,204077,S88001441,K,DIBELS 8th Edition,BOY,2026-09-13,304,Below Benchmark,24,19,13,
+Oak Elementary (sample),Sanchez,Caleb,204084,S88001572,K,DIBELS 8th Edition,BOY,2026-09-10,313,At Benchmark,26,21,15,
+Oak Elementary (sample),Cole,Trinity,204091,S88001703,K,DIBELS 8th Edition,BOY,2026-09-15,402,Above Benchmark,46,41,40,
+Oak Elementary (sample),Lee,Benjamin,204098,S88001834,K,DIBELS 8th Edition,BOY,2026-09-15,310,At Benchmark,26,21,14,
+Oak Elementary (sample),Lee,Kai,204105,S88001965,K,DIBELS 8th Edition,BOY,2026-09-12,208,Well Below Benchmark,3,0,0,
+Oak Elementary (sample),Chavez,Olivia,204112,S88002096,K,DIBELS 8th Edition,BOY,2026-09-11,321,At Benchmark,28,23,17,
+Oak Elementary (sample),Adams,Zara,204119,S88002227,K,DIBELS 8th Edition,BOY,2026-09-16,298,Below Benchmark,23,18,11,
+Oak Elementary (sample),Jenkins,Brianna,204126,S88002358,K,DIBELS 8th Edition,BOY,2026-09-12,375,Above Benchmark,40,35,32,
+Oak Elementary (sample),Morales,Yusuf,204133,S88002489,1,DIBELS 8th Edition,BOY,2026-09-12,390,At Benchmark,43,23,42,46
+Oak Elementary (sample),Flores,Daniel,204140,S88002620,1,DIBELS 8th Edition,BOY,2026-09-11,398,At Benchmark,44,24,44,49
+Oak Elementary (sample),Evans,Fatima,204147,S88002751,1,DIBELS 8th Edition,BOY,2026-09-18,390,At Benchmark,43,23,42,46
+Oak Elementary (sample),Nguyen,Jasmine,204154,S88002882,1,DIBELS 8th Edition,BOY,2026-09-16,410,At Benchmark,47,27,48,54
+Oak Elementary (sample),Turner,Wei,204161,S88003013,1,DIBELS 8th Edition,BOY,2026-09-18,369,Below Benchmark,38,18,36,37
+Oak Elementary (sample),Sullivan,Keisha,204168,S88003144,1,DIBELS 8th Edition,BOY,2026-09-17,476,Above Benchmark,62,42,66,81
+Oak Elementary (sample),Kim,Caleb,204175,S88003275,1,DIBELS 8th Edition,BOY,2026-09-11,361,Below Benchmark,37,17,34,34
+Oak Elementary (sample),Alvarez,Rafael,204182,S88003406,1,DIBELS 8th Edition,BOY,2026-09-13,348,Below Benchmark,34,14,31,29
+Oak Elementary (sample),Phillips,Fatima,204189,S88003537,1,DIBELS 8th Edition,BOY,2026-09-15,378,At Benchmark,40,20,39,41
+Oak Elementary (sample),Cruz,Keisha,204196,S88003668,1,DIBELS 8th Edition,BOY,2026-09-18,488,Above Benchmark,64,44,69,85
+Oak Elementary (sample),James,Jamal,204203,S88003799,1,DIBELS 8th Edition,BOY,2026-09-15,348,Below Benchmark,34,14,31,29
+Oak Elementary (sample),Green,Anika,204210,S88003930,1,DIBELS 8th Edition,BOY,2026-09-13,389,At Benchmark,43,23,42,45
+Oak Elementary (sample),Campbell,Mason,204217,S88004061,1,DIBELS 8th Edition,BOY,2026-09-13,433,At Benchmark,52,32,54,63
+Oak Elementary (sample),Hall,Aarav,204224,S88004192,1,DIBELS 8th Edition,BOY,2026-09-16,344,Below Benchmark,33,13,30,28
+Oak Elementary (sample),Cruz,Victor,204231,S88004323,1,DIBELS 8th Edition,BOY,2026-09-10,392,At Benchmark,43,23,43,47
+Oak Elementary (sample),Gray,Ava,204238,S88004454,1,DIBELS 8th Edition,BOY,2026-09-10,388,At Benchmark,42,22,42,45
+Oak Elementary (sample),Miller,Nathan,204245,S88004585,1,DIBELS 8th Edition,BOY,2026-09-17,394,At Benchmark,44,24,43,48
+Oak Elementary (sample),Bennett,Luna,204252,S88004716,1,DIBELS 8th Edition,BOY,2026-09-13,360,Below Benchmark,36,16,34,34
+Oak Elementary (sample),Young,Jayden,204259,S88004847,1,DIBELS 8th Edition,BOY,2026-09-14,455,Above Benchmark,57,37,60,72
+Oak Elementary (sample),Torres,Rosa,204266,S88004978,1,DIBELS 8th Edition,BOY,2026-09-16,404,At Benchmark,46,26,46,52
+Oak Elementary (sample),Walker,Mia,204273,S88005109,3,DIBELS 8th Edition,BOY,2026-09-13,493,Below Benchmark,,,82,91
+Oak Elementary (sample),Wright,Deja,204280,S88005240,3,DIBELS 8th Edition,BOY,2026-09-13,565,At Benchmark,,,102,120
+Oak Elementary (sample),Murphy,Ethan,204287,S88005371,3,DIBELS 8th Edition,BOY,2026-09-14,524,At Benchmark,,,91,104
+Oak Elementary (sample),Hernandez,Brianna,204294,S88005502,3,DIBELS 8th Edition,BOY,2026-09-15,521,At Benchmark,,,90,103
+Oak Elementary (sample),Perez,Andre,204301,S88005633,3,DIBELS 8th Edition,BOY,2026-09-11,529,At Benchmark,,,92,106
+Oak Elementary (sample),Foster,Isabella,204308,S88005764,3,DIBELS 8th Edition,BOY,2026-09-17,550,At Benchmark,,,98,114
+Oak Elementary (sample),Green,Naomi,204315,S88005895,3,DIBELS 8th Edition,BOY,2026-09-12,556,At Benchmark,,,99,116
+Oak Elementary (sample),Williams,Hector,204322,S88006026,3,DIBELS 8th Edition,BOY,2026-09-18,505,Below Benchmark,,,85,96
+Oak Elementary (sample),Bennett,Naomi,204329,S88006157,3,DIBELS 8th Edition,BOY,2026-09-13,563,At Benchmark,,,101,119
+Oak Elementary (sample),Brooks,Sofia,204336,S88006288,3,DIBELS 8th Edition,BOY,2026-09-13,453,Well Below Benchmark,,,71,75
+Oak Elementary (sample),Bennett,Valeria,204343,S88006419,3,DIBELS 8th Edition,BOY,2026-09-14,581,Above Benchmark,,,106,127
+Oak Elementary (sample),Young,Ava,204350,S88006550,3,DIBELS 8th Edition,BOY,2026-09-17,478,Well Below Benchmark,,,78,85
+Oak Elementary (sample),Patel,Maya,204357,S88006681,3,DIBELS 8th Edition,BOY,2026-09-10,546,At Benchmark,,,97,113
+Oak Elementary (sample),James,Valeria,204364,S88006812,3,DIBELS 8th Edition,BOY,2026-09-13,575,At Benchmark,,,105,124
+Oak Elementary (sample),Perez,Grace,204371,S88006943,3,DIBELS 8th Edition,BOY,2026-09-15,571,At Benchmark,,,103,122
+Oak Elementary (sample),Garcia,Alejandro,204378,S88007074,3,DIBELS 8th Edition,BOY,2026-09-14,544,At Benchmark,,,96,111
+Oak Elementary (sample),Reed,Hana,204385,S88007205,3,DIBELS 8th Edition,BOY,2026-09-13,487,Below Benchmark,,,80,89
+Oak Elementary (sample),Young,Daniel,204392,S88007336,3,DIBELS 8th Edition,BOY,2026-09-10,571,At Benchmark,,,103,122
+Oak Elementary (sample),Diaz,Anika,204399,S88007467,3,DIBELS 8th Edition,BOY,2026-09-11,522,At Benchmark,,,90,103
+Oak Elementary (sample),Evans,Malik,204406,S88007598,3,DIBELS 8th Edition,BOY,2026-09-15,524,At Benchmark,,,91,104
+Oak Elementary (sample),Stewart,Daniel,204413,S88007729,3,DIBELS 8th Edition,BOY,2026-09-11,500,Below Benchmark,,,84,94
+Oak Elementary (sample),Tran,Alejandro,204420,S88007860,3,DIBELS 8th Edition,BOY,2026-09-10,553,At Benchmark,,,98,115

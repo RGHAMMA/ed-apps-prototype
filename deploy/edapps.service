@@ -1,0 +1,24 @@
+# systemd unit for running Ed Apps directly with Node (no Docker).
+# Install: sudo cp deploy/edapps.service /etc/systemd/system/ && sudo systemctl enable --now edapps
+[Unit]
+Description=Ed Apps data dashboard
+After=network.target
+
+[Service]
+Type=simple
+User=edapps
+WorkingDirectory=/opt/edapps
+EnvironmentFile=/etc/edapps.env
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/npm run start -w server
+Restart=on-failure
+# Hardening
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/edapps
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

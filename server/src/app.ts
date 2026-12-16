@@ -7,6 +7,10 @@ import { scoreScreener } from './logic/mathScoring.js';
 import { scoreReadingAttempt } from './logic/readingScoring.js';
 import { readingRisk } from './logic/scoring.js';
 import { analyzeText } from './logic/textSupport.js';
+import type { Sql } from './connect/db.js';
+import type { AuthOptions } from './connect/auth.js';
+import { connectRouter } from './connect/routes.js';
+import { securityHeaders } from './connect/security.js';
 import { buildDashboard, buildStudentDetail, contentCards, familyLetter, fullName, teacherSummary } from './views.js';
 
 function lessonsFor(subject: 'math' | 'reading', focusId: string): string[] {
@@ -14,8 +18,17 @@ function lessonsFor(subject: 'math' | 'reading', focusId: string): string[] {
   return (READER_PROFILES as Record<string, { lessons: string[] }>)[focusId]?.lessons ?? [];
 }
 
-export function createApp(db: Db = createDb()) {
+export interface ConnectSetup {
+  sql: Sql;
+  auth: AuthOptions;
+}
+
+export function createApp(db: Db = createDb(), connect?: ConnectSetup) {
   const app = express();
+  app.disable('x-powered-by');
+  app.use(securityHeaders(process.env.NODE_ENV === 'production'));
+  // The data dashboard API has its own body limits (large CSV uploads), so it is mounted first.
+  if (connect) app.use('/api/v1', connectRouter(connect.sql, connect.auth));
   app.use(express.json({ limit: '200kb' }));
 
   const bad = (res: Response, msg: string, code = 400) => res.status(code).json({ error: msg });

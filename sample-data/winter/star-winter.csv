@@ -1,0 +1,105 @@
+Student ID,Student State ID,Student First Name,Student Last Name,Current Grade,Assessment Type,Completed Date,Screening Window Name,Unified Scaled Score,Percentile Rank,District Benchmark Category Name,Current SGP
+204595,S88011135,Thomas,Brooks,8,Star Reading,1/14/2027,Winter Screening,1193,97,At/Above Benchmark,21
+204595,S88011135,Thomas,Brooks,8,Star Math,1/18/2027,Winter Screening,1108,68,At/Above Benchmark,69
+204602,S88011266,Elijah,Young,8,Star Reading,1/13/2027,Winter Screening,1139,84,At/Above Benchmark,67
+204602,S88011266,Elijah,Young,8,Star Math,1/17/2027,Winter Screening,1099,62,At/Above Benchmark,41
+204609,S88011397,Ethan,Martinez,8,Star Reading,1/17/2027,Winter Screening,1109,68,At/Above Benchmark,83
+204609,S88011397,Ethan,Martinez,8,Star Math,1/16/2027,Winter Screening,1001,9,Urgent Intervention,46
+204616,S88011528,Leah,Tran,8,Star Reading,1/14/2027,Winter Screening,1092,58,At/Above Benchmark,33
+204616,S88011528,Leah,Tran,8,Star Math,1/14/2027,Winter Screening,1106,67,At/Above Benchmark,75
+204623,S88011659,Liam,Gray,8,Star Reading,1/12/2027,Winter Screening,1093,59,At/Above Benchmark,38
+204623,S88011659,Liam,Gray,8,Star Math,1/16/2027,Winter Screening,1188,96,At/Above Benchmark,69
+204630,S88011790,Brianna,Washington,8,Star Reading,1/18/2027,Winter Screening,1085,53,At/Above Benchmark,75
+204630,S88011790,Brianna,Washington,8,Star Math,1/14/2027,Winter Screening,1065,40,At/Above Benchmark,44
+204637,S88011921,Brianna,Foster,8,Star Reading,1/19/2027,Winter Screening,1046,29,On Watch,20
+204637,S88011921,Brianna,Foster,8,Star Math,1/12/2027,Winter Screening,1037,24,Intervention,58
+204644,S88012052,Imani,Sanchez,8,Star Reading,1/15/2027,Winter Screening,1097,61,At/Above Benchmark,99
+204644,S88012052,Imani,Sanchez,8,Star Math,1/15/2027,Winter Screening,986,6,Urgent Intervention,40
+204651,S88012183,Gabriel,James,8,Star Reading,1/13/2027,Winter Screening,1223,99,At/Above Benchmark,68
+204651,S88012183,Gabriel,James,8,Star Math,1/17/2027,Winter Screening,1182,96,At/Above Benchmark,46
+204658,S88012314,Liam,Walker,8,Star Reading,1/17/2027,Winter Screening,1079,49,At/Above Benchmark,86
+204658,S88012314,Liam,Walker,8,Star Math,1/16/2027,Winter Screening,1139,84,At/Above Benchmark,32
+204665,S88012445,Daniel,Nguyen,8,Star Reading,1/12/2027,Winter Screening,1009,12,Intervention,50
+204665,S88012445,Daniel,Nguyen,8,Star Math,1/19/2027,Winter Screening,985,6,Urgent Intervention,21
+204672,S88012576,Xavier,Edwards,8,Star Reading,1/16/2027,Winter Screening,1115,72,At/Above Benchmark,18
+204672,S88012576,Xavier,Edwards,8,Star Math,1/17/2027,Winter Screening,1056,34,On Watch,38
+204679,S88012707,Hector,Kim,8,Star Reading,1/19/2027,Winter Screening,1032,21,Intervention,23
+204679,S88012707,Hector,Kim,8,Star Math,1/18/2027,Winter Screening,960,2,Urgent Intervention,39
+204686,S88012838,Gabriel,Robinson,8,Star Reading,1/16/2027,Winter Screening,1008,11,Intervention,15
+204686,S88012838,Gabriel,Robinson,8,Star Math,1/18/2027,Winter Screening,1043,27,On Watch,24
+204693,S88012969,Leah,Bennett,8,Star Reading,1/18/2027,Winter Screening,1193,97,At/Above Benchmark,63
+204693,S88012969,Leah,Bennett,8,Star Math,1/14/2027,Winter Screening,1143,85,At/Above Benchmark,73
+204700,S88013100,Emily,Reed,8,Star Reading,1/13/2027,Winter Screening,1138,83,At/Above Benchmark,42
+204700,S88013100,Emily,Reed,8,Star Math,1/12/2027,Winter Screening,1136,83,At/Above Benchmark,26
+204707,S88013231,Xavier,Cruz,8,Star Reading,1/16/2027,Winter Screening,1117,73,At/Above Benchmark,68
+204707,S88013231,Xavier,Cruz,8,Star Math,1/13/2027,Winter Screening,1057,35,On Watch,76
+204714,S88013362,Diego,Johnson,8,Star Reading,1/16/2027,Winter Screening,1051,32,On Watch,63
+204714,S88013362,Diego,Johnson,8,Star Math,1/12/2027,Winter Screening,1027,19,Intervention,16
+204721,S88013493,Deja,Baker,8,Star Reading,1/12/2027,Winter Screening,1128,79,At/Above Benchmark,50
+204721,S88013493,Deja,Baker,8,Star Math,1/17/2027,Winter Screening,1115,72,At/Above Benchmark,71
+204728,S88013624,Andre,Roberts,8,Star Reading,1/12/2027,Winter Screening,1177,95,At/Above Benchmark,92
+204728,S88013624,Andre,Roberts,8,Star Math,1/12/2027,Winter Screening,1171,94,At/Above Benchmark,99
+204735,S88013755,Elijah,Baker,8,Star Reading,1/14/2027,Winter Screening,974,4,Urgent Intervention,55
+204735,S88013755,Elijah,Baker,8,Star Math,1/18/2027,Winter Screening,995,8,Urgent Intervention,34
+204742,S88013886,Zoe,Ahmed,8,Star Reading,1/20/2027,Winter Screening,1063,39,On Watch,38
+204742,S88013886,Zoe,Ahmed,8,Star Math,1/19/2027,Winter Screening,1021,16,Intervention,24
+204749,S88014017,Olivia,Williams,8,Star Reading,1/14/2027,Winter Screening,993,7,Urgent Intervention,31
+204749,S88014017,Olivia,Williams,8,Star Math,1/16/2027,Winter Screening,975,4,Urgent Intervention,37
+204756,S88014148,Riley,Davis,8,Star Reading,1/19/2027,Winter Screening,1103,65,At/Above Benchmark,87
+204756,S88014148,Riley,Davis,8,Star Math,1/19/2027,Winter Screening,1133,81,At/Above Benchmark,1
+204763,S88014279,Zara,Gomez,8,Star Reading,1/13/2027,Winter Screening,1051,31,On Watch,74
+204763,S88014279,Zara,Gomez,8,Star Math,1/18/2027,Winter Screening,1052,32,On Watch,25
+204770,S88014410,Isabella,Johnson,8,Star Reading,1/18/2027,Winter Screening,1035,23,Intervention,78
+204770,S88014410,Isabella,Johnson,8,Star Math,1/12/2027,Winter Screening,1097,61,At/Above Benchmark,56
+204777,S88014541,Olivia,Foster,7,Star Reading,1/16/2027,Winter Screening,1048,45,At/Above Benchmark,64
+204777,S88014541,Olivia,Foster,7,Star Math,1/18/2027,Winter Screening,965,7,Urgent Intervention,67
+204784,S88014672,Camila,Scott,7,Star Reading,1/19/2027,Winter Screening,1065,56,At/Above Benchmark,34
+204784,S88014672,Camila,Scott,7,Star Math,1/16/2027,Winter Screening,994,16,Intervention,10
+204791,S88014803,Omar,Ortiz,7,Star Reading,1/17/2027,Winter Screening,1099,77,At/Above Benchmark,56
+204791,S88014803,Omar,Ortiz,7,Star Math,1/18/2027,Winter Screening,1061,54,At/Above Benchmark,69
+204798,S88014934,Andre,Campbell,7,Star Reading,1/20/2027,Winter Screening,1040,40,At/Above Benchmark,45
+204798,S88014934,Andre,Campbell,7,Star Math,1/13/2027,Winter Screening,1056,50,At/Above Benchmark,75
+204805,S88015065,Xavier,Reed,7,Star Reading,1/16/2027,Winter Screening,1052,48,At/Above Benchmark,56
+204805,S88015065,Xavier,Reed,7,Star Math,1/19/2027,Winter Screening,1053,48,At/Above Benchmark,37
+204812,S88015196,Leah,Ross,7,Star Reading,1/18/2027,Winter Screening,1054,50,At/Above Benchmark,20
+204812,S88015196,Leah,Ross,7,Star Math,1/14/2027,Winter Screening,1029,33,On Watch,71
+204819,S88015327,Imani,Morales,7,Star Reading,1/17/2027,Winter Screening,1188,99,At/Above Benchmark,63
+204819,S88015327,Imani,Morales,7,Star Math,1/19/2027,Winter Screening,1128,89,At/Above Benchmark,67
+204826,S88015458,Victor,Sullivan,7,Star Reading,1/12/2027,Winter Screening,1093,74,At/Above Benchmark,16
+204826,S88015458,Victor,Sullivan,7,Star Math,1/13/2027,Winter Screening,1113,83,At/Above Benchmark,45
+204833,S88015589,Omar,Alvarez,7,Star Reading,1/18/2027,Winter Screening,1061,54,At/Above Benchmark,41
+204833,S88015589,Omar,Alvarez,7,Star Math,1/16/2027,Winter Screening,1088,71,At/Above Benchmark,63
+204840,S88015720,Tariq,Gomez,7,Star Reading,1/15/2027,Winter Screening,1009,22,Intervention,43
+204840,S88015720,Tariq,Gomez,7,Star Math,1/20/2027,Winter Screening,902,1,Urgent Intervention,8
+204847,S88015851,Anika,Murphy,7,Star Reading,1/12/2027,Winter Screening,1084,68,At/Above Benchmark,73
+204847,S88015851,Anika,Murphy,7,Star Math,1/13/2027,Winter Screening,1017,26,On Watch,95
+204854,S88015982,Ava,Kim,7,Star Reading,1/15/2027,Winter Screening,1106,80,At/Above Benchmark,20
+204854,S88015982,Ava,Kim,7,Star Math,1/20/2027,Winter Screening,1058,52,At/Above Benchmark,59
+204861,S88016113,Wei,Rodriguez,7,Star Reading,1/13/2027,Winter Screening,1090,72,At/Above Benchmark,62
+204861,S88016113,Wei,Rodriguez,7,Star Math,1/19/2027,Winter Screening,1055,50,At/Above Benchmark,53
+204868,S88016244,Carlos,Mitchell,7,Star Reading,1/16/2027,Winter Screening,1165,97,At/Above Benchmark,47
+204868,S88016244,Carlos,Mitchell,7,Star Math,1/16/2027,Winter Screening,1199,99,At/Above Benchmark,51
+204875,S88016375,Anika,Hughes,7,Star Reading,1/15/2027,Winter Screening,1004,20,Intervention,99
+204875,S88016375,Anika,Hughes,7,Star Math,1/19/2027,Winter Screening,1012,24,Intervention,62
+204882,S88016506,Gabriel,Gray,7,Star Reading,1/16/2027,Winter Screening,1104,79,At/Above Benchmark,15
+204882,S88016506,Gabriel,Gray,7,Star Math,1/19/2027,Winter Screening,1135,91,At/Above Benchmark,85
+204889,S88016637,Sara,Mitchell,7,Star Reading,1/13/2027,Winter Screening,1106,80,At/Above Benchmark,41
+204889,S88016637,Sara,Mitchell,7,Star Math,1/20/2027,Winter Screening,1112,83,At/Above Benchmark,32
+204896,S88016768,Imani,Jackson,7,Star Reading,1/18/2027,Winter Screening,1084,69,At/Above Benchmark,40
+204896,S88016768,Imani,Jackson,7,Star Math,1/20/2027,Winter Screening,1110,82,At/Above Benchmark,7
+204903,S88016899,Leah,Lee,7,Star Reading,1/14/2027,Winter Screening,1030,34,On Watch,81
+204903,S88016899,Leah,Lee,7,Star Math,1/17/2027,Winter Screening,1046,44,At/Above Benchmark,76
+204910,S88017030,Brianna,Ramirez,7,Star Reading,1/14/2027,Winter Screening,1009,22,Intervention,39
+204910,S88017030,Brianna,Ramirez,7,Star Math,1/16/2027,Winter Screening,1022,29,On Watch,1
+204917,S88017161,Malik,Alvarez,7,Star Reading,1/13/2027,Winter Screening,1091,73,At/Above Benchmark,13
+204917,S88017161,Malik,Alvarez,7,Star Math,1/13/2027,Winter Screening,1054,50,At/Above Benchmark,54
+204924,S88017292,Keisha,Phillips,7,Star Reading,1/20/2027,Winter Screening,1001,18,Intervention,21
+204924,S88017292,Keisha,Phillips,7,Star Math,1/18/2027,Winter Screening,991,14,Intervention,77
+204931,S88017423,Rosa,Diaz,7,Star Reading,1/13/2027,Winter Screening,1070,60,At/Above Benchmark,37
+204931,S88017423,Rosa,Diaz,7,Star Math,1/14/2027,Winter Screening,1113,83,At/Above Benchmark,62
+204938,S88017554,Carlos,Adams,7,Star Reading,1/20/2027,Winter Screening,1026,31,On Watch,81
+204938,S88017554,Carlos,Adams,7,Star Math,1/19/2027,Winter Screening,1103,79,At/Above Benchmark,74
+204945,S88017685,Jamal,Cole,7,Star Reading,1/19/2027,Winter Screening,1046,44,At/Above Benchmark,59
+204945,S88017685,Jamal,Cole,7,Star Math,1/20/2027,Winter Screening,1084,69,At/Above Benchmark,60
+299991,S99999901,Jordan,Newcomb,8,Star Reading,1/19/2027,Winter Screening,1107,67,At/Above Benchmark,82
+2046090,,Eth,Martinez,8,Star Reading,1/15/2027,Winter Screening,1052,32,On Watch,71

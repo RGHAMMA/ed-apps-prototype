@@ -55,7 +55,7 @@ export default function MathScreener({ teachers, teacher }: { teachers: TeacherS
         <section className="card">
           <div className="card-head">
             <h2>{roster.teacher.classes[0].name}: {done} of {roster.students.length} finished</h2>
-            <Link className="btn small" to={`/?teacher=${teacherId}`}>See results on the dashboard</Link>
+            <Link className="btn small" to={`/prototype?teacher=${teacherId}`}>See results on the dashboard</Link>
           </div>
           <p className="muted small">Students tap their own name to start. (Picture or QR-code login for K-2 in the full product.)</p>
           <div className="meter big"><span style={{ width: `${(100 * done) / roster.students.length}%` }} /></div>
