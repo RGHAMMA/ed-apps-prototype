@@ -1,0 +1,4 @@
+sourcedId,status,dateLastModified,name,type,identifier,parentSourcedId
+org-district,active,2026-08-01,Sample Independent School District,district,D001,
+org-oak,active,2026-08-01,Oak Elementary (sample),school,101,org-district
+org-ridge,active,2026-08-01,Ridge Middle (sample),school,201,org-district

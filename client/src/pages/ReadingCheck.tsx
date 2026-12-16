@@ -53,7 +53,7 @@ export default function ReadingCheck({ teachers }: { teachers: TeacherSummary[] 
         <section className="card">
           <div className="card-head">
             <h2>{roster.teacher.classes.find((c) => c.id === section)?.name}: {done} of {roster.students.length} have a winter result</h2>
-            <Link className="btn small" to={`/?teacher=${readingTeacher.id}&section=${section}`}>See results on the dashboard</Link>
+            <Link className="btn small" to={`/prototype?teacher=${readingTeacher.id}&section=${section}`}>See results on the dashboard</Link>
           </div>
           <p className="muted small">A student's first check in the winter window counts as their winter screening. Later checks are practice.</p>
           <div className="roster">

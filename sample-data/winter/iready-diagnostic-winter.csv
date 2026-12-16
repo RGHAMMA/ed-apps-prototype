@@ -1,0 +1,171 @@
+Student ID,Last Name,First Name,Student Grade,Academic Year,School,Subject,Start Date,Completion Date,Overall Scale Score,Overall Placement,Overall Relative Placement,Percentile,Percent Progress to Annual Typical Growth (%),Phonological Awareness Placement,Phonics Placement,High-Frequency Words Placement,Vocabulary Placement,Comprehension: Literature Placement,Comprehension: Informational Text Placement,Number and Operations Placement,Algebra and Algebraic Thinking Placement,Measurement and Data Placement,Geometry Placement
+204007,Gonzalez,Liam,K,2026-2027,Oak Elementary (sample),Reading,1/14/2027,1/14/2027,373,Early K,Early On Grade Level,41,32,Level K,Early K,Early K,Early K,Early K,Early K,,,,
+204007,Gonzalez,Liam,K,2026-2027,Oak Elementary (sample),Math,1/17/2027,1/17/2027,370,Early K,Early On Grade Level,37,10,,,,,,,Level K,Early K,Mid K,Early K
+204014,Ortiz,Rafael,K,2026-2027,Oak Elementary (sample),Reading,1/15/2027,1/15/2027,401,Mid K,Mid or Above Grade Level,76,54,Mid K,Mid K,Mid K,Mid K,Mid K,Mid K,,,,
+204014,Ortiz,Rafael,K,2026-2027,Oak Elementary (sample),Math,1/18/2027,1/18/2027,388,Mid K,Mid or Above Grade Level,61,46,,,,,,,Mid K,Mid K,Mid K,Early K
+204021,Evans,Ava,K,2026-2027,Oak Elementary (sample),Reading,1/15/2027,1/15/2027,367,Emerging K,Emerging K,33,31,Level K,Level K,Level K,Early K,Level K,Level K,,,,
+204021,Evans,Ava,K,2026-2027,Oak Elementary (sample),Math,1/13/2027,1/13/2027,374,Early K,Early On Grade Level,42,34,,,,,,,Early K,Early K,Level K,Early K
+204028,Brooks,Tariq,K,2026-2027,Oak Elementary (sample),Reading,1/16/2027,1/16/2027,403,Mid K,Mid or Above Grade Level,77,54,Mid K,Early K,Early K,Early K,Mid K,Mid K,,,,
+204028,Brooks,Tariq,K,2026-2027,Oak Elementary (sample),Math,1/13/2027,1/13/2027,379,Early K,Early On Grade Level,48,33,,,,,,,Early K,Early K,Level K,Mid K
+204035,Martin,Riley,K,2026-2027,Oak Elementary (sample),Reading,1/18/2027,1/18/2027,430,Mid K,Mid or Above Grade Level,95,56,Mid K,Mid K,Mid K,Mid K,Mid K,Mid K,,,,
+204035,Martin,Riley,K,2026-2027,Oak Elementary (sample),Math,1/14/2027,1/14/2027,414,Mid K,Mid or Above Grade Level,87,73,,,,,,,Mid K,Mid K,Early K,Level K
+204042,White,Camila,K,2026-2027,Oak Elementary (sample),Reading,1/14/2027,1/14/2027,371,Early K,Early On Grade Level,38,16,Early K,Mid K,Early K,Early K,Early K,Early K,,,,
+204042,White,Camila,K,2026-2027,Oak Elementary (sample),Math,1/14/2027,1/14/2027,398,Mid K,Mid or Above Grade Level,73,1,,,,,,,Mid K,Mid K,Mid K,Mid K
+204049,Johnson,Sofia,K,2026-2027,Oak Elementary (sample),Reading,1/12/2027,1/12/2027,397,Mid K,Mid or Above Grade Level,71,89,Mid K,Mid K,Mid K,Early K,Mid K,Mid K,,,,
+204049,Johnson,Sofia,K,2026-2027,Oak Elementary (sample),Math,1/19/2027,1/19/2027,391,Mid K,Mid or Above Grade Level,64,44,,,,,,,Mid K,Mid K,Mid K,Mid K
+204056,Ahmed,Samuel,K,2026-2027,Oak Elementary (sample),Reading,1/12/2027,1/12/2027,332,Emerging K,Emerging K,5,42,Level K,Level K,Level K,Level K,Level K,Level K,,,,
+204056,Ahmed,Samuel,K,2026-2027,Oak Elementary (sample),Math,1/15/2027,1/15/2027,329,Emerging K,Emerging K,5,26,,,,,,,Level K,Level K,Level K,Level K
+204063,Baker,Luna,K,2026-2027,Oak Elementary (sample),Reading,1/17/2027,1/17/2027,418,Mid K,Mid or Above Grade Level,90,40,Mid K,Mid K,Early K,Early K,Mid K,Mid K,,,,
+204063,Baker,Luna,K,2026-2027,Oak Elementary (sample),Math,1/14/2027,1/14/2027,407,Mid K,Mid or Above Grade Level,81,48,,,,,,,Mid K,Mid K,Mid K,Early K
+204070,Adams,Priya,K,2026-2027,Oak Elementary (sample),Reading,1/19/2027,1/19/2027,367,Emerging K,Emerging K,33,45,Level K,Level K,Early K,Level K,Early K,Early K,,,,
+204070,Adams,Priya,K,2026-2027,Oak Elementary (sample),Math,1/18/2027,1/18/2027,353,Emerging K,Emerging K,18,43,,,,,,,Level K,Level K,Level K,Level K
+204077,Tran,Sara,K,2026-2027,Oak Elementary (sample),Reading,1/18/2027,1/18/2027,366,Emerging K,Emerging K,32,49,Level K,Level K,Level K,Level K,Level K,Level K,,,,
+204077,Tran,Sara,K,2026-2027,Oak Elementary (sample),Math,1/16/2027,1/16/2027,335,Emerging K,Emerging K,7,60,,,,,,,Level K,Level K,Level K,Level K
+204084,Sanchez,Caleb,K,2026-2027,Oak Elementary (sample),Reading,1/20/2027,1/20/2027,366,Emerging K,Emerging K,32,16,Level K,Level K,Early K,Level K,Level K,Level K,,,,
+204084,Sanchez,Caleb,K,2026-2027,Oak Elementary (sample),Math,1/16/2027,1/16/2027,374,Early K,Early On Grade Level,42,11,,,,,,,Early K,Mid K,Early K,Early K
+204091,Cole,Trinity,K,2026-2027,Oak Elementary (sample),Reading,1/20/2027,1/20/2027,451,Mid K,Mid or Above Grade Level,99,85,Early K,Mid K,Mid K,Early K,Mid K,Mid K,,,,
+204091,Cole,Trinity,K,2026-2027,Oak Elementary (sample),Math,1/15/2027,1/15/2027,427,Mid K,Mid or Above Grade Level,94,0,,,,,,,Mid K,Mid K,Mid K,Mid K
+204098,Lee,Benjamin,K,2026-2027,Oak Elementary (sample),Reading,1/13/2027,1/13/2027,359,Emerging K,Emerging K,24,38,Level K,Early K,Level K,Level K,Level K,Level K,,,,
+204098,Lee,Benjamin,K,2026-2027,Oak Elementary (sample),Math,1/13/2027,1/13/2027,374,Early K,Early On Grade Level,42,55,,,,,,,Early K,Early K,Early K,Early K
+204105,Lee,Kai,K,2026-2027,Oak Elementary (sample),Reading,1/20/2027,1/20/2027,320,Emerging K,Emerging K,2,85,Level K,Level K,Level K,Level K,Level K,Level K,,,,
+204105,Lee,Kai,K,2026-2027,Oak Elementary (sample),Math,1/13/2027,1/13/2027,350,Emerging K,Emerging K,16,36,,,,,,,Level K,Level K,Level K,Level K
+204112,Chavez,Olivia,K,2026-2027,Oak Elementary (sample),Reading,1/12/2027,1/12/2027,368,Early K,Early On Grade Level,35,35,Early K,Level K,Mid K,Early K,Level K,Early K,,,,
+204112,Chavez,Olivia,K,2026-2027,Oak Elementary (sample),Math,1/13/2027,1/13/2027,351,Emerging K,Emerging K,16,12,,,,,,,Level K,Level K,Level K,Level K
+204119,Adams,Zara,K,2026-2027,Oak Elementary (sample),Reading,1/15/2027,1/15/2027,359,Emerging K,Emerging K,25,98,Level K,Early K,Level K,Level K,Level K,Early K,,,,
+204119,Adams,Zara,K,2026-2027,Oak Elementary (sample),Math,1/19/2027,1/19/2027,375,Early K,Early On Grade Level,44,90,,,,,,,Level K,Mid K,Level K,Early K
+204126,Jenkins,Brianna,K,2026-2027,Oak Elementary (sample),Reading,1/16/2027,1/16/2027,372,Early K,Early On Grade Level,39,93,Early K,Early K,Early K,Mid K,Mid K,Early K,,,,
+204126,Jenkins,Brianna,K,2026-2027,Oak Elementary (sample),Math,1/18/2027,1/18/2027,365,Emerging K,Emerging K,31,12,,,,,,,Level K,Early K,Level K,Level K
+204133,Morales,Yusuf,1,2026-2027,Oak Elementary (sample),Reading,1/13/2027,1/13/2027,388,Level K,1 Grade Level Below,25,75,Early 1,Level K,Early 1,Level K,Early 1,Level K,,,,
+204133,Morales,Yusuf,1,2026-2027,Oak Elementary (sample),Math,1/15/2027,1/15/2027,366,Level K,2 Grade Levels Below,8,85,,,,,,,Level K,Level K,Level K,Level K
+204140,Flores,Daniel,1,2026-2027,Oak Elementary (sample),Reading,1/17/2027,1/17/2027,424,Mid 1,Mid or Above Grade Level,70,6,Mid 1,Mid 1,Early 1,Mid 1,Mid 1,Mid 1,,,,
+204140,Flores,Daniel,1,2026-2027,Oak Elementary (sample),Math,1/13/2027,1/13/2027,413,Mid 1,Mid or Above Grade Level,56,38,,,,,,,Mid 1,Mid 1,Mid 1,Mid 1
+204147,Evans,Fatima,1,2026-2027,Oak Elementary (sample),Reading,1/12/2027,1/12/2027,361,Level K,3 or More Grade Levels Below,6,111,Level K,Level K,Level K,Level K,Level K,Level K,,,,
+204147,Evans,Fatima,1,2026-2027,Oak Elementary (sample),Math,1/19/2027,1/19/2027,369,Level K,2 Grade Levels Below,10,77,,,,,,,Level K,Level K,Level K,Level K
+204154,Nguyen,Jasmine,1,2026-2027,Oak Elementary (sample),Reading,1/19/2027,1/19/2027,420,Mid 1,Mid or Above Grade Level,66,92,Mid 1,Mid 1,Mid 1,Mid 1,Mid 1,Mid 1,,,,
+204154,Nguyen,Jasmine,1,2026-2027,Oak Elementary (sample),Math,1/19/2027,1/19/2027,412,Mid 1,Mid or Above Grade Level,55,39,,,,,,,Early 1,Mid 1,Early 1,Early 1
+204161,Turner,Wei,1,2026-2027,Oak Elementary (sample),Reading,1/16/2027,1/16/2027,366,Level K,2 Grade Levels Below,8,53,Level K,Level K,Level K,Level K,Level K,Level K,,,,
+204161,Turner,Wei,1,2026-2027,Oak Elementary (sample),Math,1/19/2027,1/19/2027,360,Level K,3 or More Grade Levels Below,5,55,,,,,,,Level K,Level K,Level K,Level K
+204168,Sullivan,Keisha,1,2026-2027,Oak Elementary (sample),Reading,1/16/2027,1/16/2027,438,Mid 1,Mid or Above Grade Level,84,69,Early 1,Early 1,Mid 1,Mid 1,Mid 1,Mid 1,,,,
+204168,Sullivan,Keisha,1,2026-2027,Oak Elementary (sample),Math,1/20/2027,1/20/2027,456,Mid 1,Mid or Above Grade Level,94,7,,,,,,,Mid 1,Early 1,Mid 1,Mid 1
+204175,Kim,Caleb,1,2026-2027,Oak Elementary (sample),Reading,1/12/2027,1/12/2027,410,Mid 1,Mid or Above Grade Level,52,45,Mid 1,Mid 1,Early 1,Mid 1,Mid 1,Mid 1,,,,
+204175,Kim,Caleb,1,2026-2027,Oak Elementary (sample),Math,1/14/2027,1/14/2027,395,Level K,1 Grade Level Below,33,54,,,,,,,Early 1,Level K,Level K,Early 1
+204182,Alvarez,Rafael,1,2026-2027,Oak Elementary (sample),Reading,1/12/2027,1/12/2027,384,Level K,1 Grade Level Below,21,31,Level K,Level K,Level K,Early 1,Level K,Level K,,,,
+204182,Alvarez,Rafael,1,2026-2027,Oak Elementary (sample),Math,1/17/2027,1/17/2027,366,Level K,2 Grade Levels Below,8,23,,,,,,,Level K,Level K,Level K,Level K
+204189,Phillips,Fatima,1,2026-2027,Oak Elementary (sample),Reading,1/12/2027,1/12/2027,387,Level K,1 Grade Level Below,25,30,Level K,Level K,Level K,Early 1,Level K,Early 1,,,,
+204189,Phillips,Fatima,1,2026-2027,Oak Elementary (sample),Math,1/18/2027,1/18/2027,375,Level K,2 Grade Levels Below,14,79,,,,,,,Level K,Level K,Level K,Level K
+204196,Cruz,Keisha,1,2026-2027,Oak Elementary (sample),Reading,1/18/2027,1/18/2027,434,Mid 1,Mid or Above Grade Level,81,47,Early 1,Early 1,Mid 1,Early 1,Mid 1,Mid 1,,,,
+204196,Cruz,Keisha,1,2026-2027,Oak Elementary (sample),Math,1/20/2027,1/20/2027,423,Mid 1,Mid or Above Grade Level,69,55,,,,,,,Mid 1,Mid 1,Mid 1,Mid 1
+204203,James,Jamal,1,2026-2027,Oak Elementary (sample),Reading,1/20/2027,1/20/2027,359,Level K,3 or More Grade Levels Below,5,42,Level K,Level K,Level K,Level K,Level K,Level K,,,,
+204203,James,Jamal,1,2026-2027,Oak Elementary (sample),Math,1/20/2027,1/20/2027,388,Level K,1 Grade Level Below,25,18,,,,,,,Level K,Early 1,Level K,Level K
+204210,Green,Anika,1,2026-2027,Oak Elementary (sample),Reading,1/20/2027,1/20/2027,390,Level K,1 Grade Level Below,27,70,Level K,Level K,Early 1,Level K,Level K,Level K,,,,
+204210,Green,Anika,1,2026-2027,Oak Elementary (sample),Math,1/16/2027,1/16/2027,398,Early 1,Early On Grade Level,37,34,,,,,,,Early 1,Early 1,Early 1,Level K
+204217,Campbell,Mason,1,2026-2027,Oak Elementary (sample),Reading,1/14/2027,1/14/2027,390,Level K,1 Grade Level Below,28,10,Level K,Level K,Level K,Level K,Level K,Level K,,,,
+204217,Campbell,Mason,1,2026-2027,Oak Elementary (sample),Math,1/13/2027,1/13/2027,411,Mid 1,Mid or Above Grade Level,54,48,,,,,,,Mid 1,Mid 1,Early 1,Mid 1
+204224,Hall,Aarav,1,2026-2027,Oak Elementary (sample),Reading,1/13/2027,1/13/2027,383,Level K,1 Grade Level Below,20,42,Level K,Early 1,Level K,Level K,Level K,Level K,,,,
+204224,Hall,Aarav,1,2026-2027,Oak Elementary (sample),Math,1/12/2027,1/12/2027,403,Early 1,Early On Grade Level,43,52,,,,,,,Early 1,Level K,Early 1,Early 1
+204231,Cruz,Victor,1,2026-2027,Oak Elementary (sample),Reading,1/12/2027,1/12/2027,429,Mid 1,Mid or Above Grade Level,76,63,Mid 1,Mid 1,Mid 1,Mid 1,Mid 1,Mid 1,,,,
+204231,Cruz,Victor,1,2026-2027,Oak Elementary (sample),Math,1/13/2027,1/13/2027,422,Mid 1,Mid or Above Grade Level,68,70,,,,,,,Mid 1,Early 1,Mid 1,Mid 1
+204238,Gray,Ava,1,2026-2027,Oak Elementary (sample),Reading,1/17/2027,1/17/2027,417,Mid 1,Mid or Above Grade Level,61,40,Mid 1,Early 1,Mid 1,Mid 1,Mid 1,Mid 1,,,,
+204238,Gray,Ava,1,2026-2027,Oak Elementary (sample),Math,1/20/2027,1/20/2027,420,Mid 1,Mid or Above Grade Level,66,3,,,,,,,Mid 1,Mid 1,Mid 1,Mid 1
+204245,Miller,Nathan,1,2026-2027,Oak Elementary (sample),Reading,1/20/2027,1/20/2027,445,Mid 1,Mid or Above Grade Level,89,114,Early 1,Mid 1,Mid 1,Mid 1,Mid 1,Early 1,,,,
+204245,Miller,Nathan,1,2026-2027,Oak Elementary (sample),Math,1/19/2027,1/19/2027,446,Mid 1,Mid or Above Grade Level,89,69,,,,,,,Mid 1,Mid 1,Mid 1,Mid 1
+204252,Bennett,Luna,1,2026-2027,Oak Elementary (sample),Reading,1/18/2027,1/18/2027,380,Level K,1 Grade Level Below,18,63,Early 1,Level K,Early 1,Level K,Early 1,Early 1,,,,
+204252,Bennett,Luna,1,2026-2027,Oak Elementary (sample),Math,1/15/2027,1/15/2027,378,Level K,2 Grade Levels Below,16,34,,,,,,,Level K,Level K,Level K,Level K
+204259,Young,Jayden,1,2026-2027,Oak Elementary (sample),Reading,1/12/2027,1/12/2027,428,Mid 1,Mid or Above Grade Level,75,36,Mid 1,Mid 1,Mid 1,Mid 1,Mid 1,Mid 1,,,,
+204259,Young,Jayden,1,2026-2027,Oak Elementary (sample),Math,1/12/2027,1/12/2027,430,Mid 1,Mid or Above Grade Level,76,35,,,,,,,Mid 1,Early 1,Mid 1,Early 1
+204266,Torres,Rosa,1,2026-2027,Oak Elementary (sample),Reading,1/12/2027,1/12/2027,434,Mid 1,Mid or Above Grade Level,81,39,Mid 1,Mid 1,Mid 1,Mid 1,Early 1,Mid 1,,,,
+204266,Torres,Rosa,1,2026-2027,Oak Elementary (sample),Math,1/19/2027,1/19/2027,438,Mid 1,Mid or Above Grade Level,84,29,,,,,,,Mid 1,Early 1,Mid 1,Early 1
+204273,Walker,Mia,3,2026-2027,Oak Elementary (sample),Reading,1/13/2027,1/13/2027,449,Level 2,1 Grade Level Below,31,22,Level 2,Level 2,Level 2,Level 2,Early 3,Early 3,,,,
+204273,Walker,Mia,3,2026-2027,Oak Elementary (sample),Math,1/13/2027,1/13/2027,476,Mid 3,Mid or Above Grade Level,65,14,,,,,,,Mid 3,Mid 3,Early 3,Mid 3
+204280,Wright,Deja,3,2026-2027,Oak Elementary (sample),Reading,1/18/2027,1/18/2027,484,Mid 3,Mid or Above Grade Level,75,74,Mid 3,Mid 3,Mid 3,Mid 3,Mid 3,Mid 3,,,,
+204280,Wright,Deja,3,2026-2027,Oak Elementary (sample),Math,1/18/2027,1/18/2027,475,Mid 3,Mid or Above Grade Level,64,13,,,,,,,Mid 3,Mid 3,Mid 3,Mid 3
+204287,Murphy,Ethan,3,2026-2027,Oak Elementary (sample),Reading,1/13/2027,1/13/2027,446,Level 2,1 Grade Level Below,27,31,Early 3,Level 1,Level 1,Level 1,Level 2,Level 1,,,,
+204287,Murphy,Ethan,3,2026-2027,Oak Elementary (sample),Math,1/12/2027,1/12/2027,437,Level 2,1 Grade Level Below,18,14,,,,,,,Level 2,Level 2,Early 3,Level 2
+204294,Hernandez,Brianna,3,2026-2027,Oak Elementary (sample),Reading,1/15/2027,1/15/2027,431,Level 1,2 Grade Levels Below,14,36,Level K,Level K,Level 1,Level 2,Level 2,Level 2,,,,
+204294,Hernandez,Brianna,3,2026-2027,Oak Elementary (sample),Math,1/18/2027,1/18/2027,438,Level 2,1 Grade Level Below,19,12,,,,,,,Level 2,Level 2,Level 1,Level 1
+204301,Perez,Andre,3,2026-2027,Oak Elementary (sample),Reading,1/15/2027,1/15/2027,432,Level 1,2 Grade Levels Below,15,60,Level 2,Level 1,Level 1,Level 1,Level 1,Early 3,,,,
+204301,Perez,Andre,3,2026-2027,Oak Elementary (sample),Math,1/14/2027,1/14/2027,437,Level 2,1 Grade Level Below,18,40,,,,,,,Level 2,Level 2,Level 1,Level 1
+204308,Foster,Isabella,3,2026-2027,Oak Elementary (sample),Reading,1/13/2027,1/13/2027,445,Level 2,1 Grade Level Below,27,53,Level 2,Early 3,Level 2,Level 2,Level 1,Level 2,,,,
+204308,Foster,Isabella,3,2026-2027,Oak Elementary (sample),Math,1/15/2027,1/15/2027,482,Mid 3,Mid or Above Grade Level,72,61,,,,,,,Mid 3,Early 3,Early 3,Mid 3
+204315,Green,Naomi,3,2026-2027,Oak Elementary (sample),Reading,1/17/2027,1/17/2027,497,Mid 3,Mid or Above Grade Level,86,69,Early 3,Mid 3,Mid 3,Mid 3,Mid 3,Mid 3,,,,
+204315,Green,Naomi,3,2026-2027,Oak Elementary (sample),Math,1/19/2027,1/19/2027,493,Mid 3,Mid or Above Grade Level,83,11,,,,,,,Early 3,Mid 3,Mid 3,Mid 3
+204322,Williams,Hector,3,2026-2027,Oak Elementary (sample),Reading,1/12/2027,1/12/2027,441,Level 2,1 Grade Level Below,22,19,Level 2,Level 2,Level 1,Level 2,Level 2,Level 2,,,,
+204322,Williams,Hector,3,2026-2027,Oak Elementary (sample),Math,1/18/2027,1/18/2027,436,Level 2,1 Grade Level Below,18,37,,,,,,,Level 1,Level 1,Early 3,Level 1
+204329,Bennett,Naomi,3,2026-2027,Oak Elementary (sample),Reading,1/20/2027,1/20/2027,477,Mid 3,Mid or Above Grade Level,67,51,Mid 3,Mid 3,Mid 3,Mid 3,Mid 3,Mid 3,,,,
+204329,Bennett,Naomi,3,2026-2027,Oak Elementary (sample),Math,1/17/2027,1/17/2027,497,Mid 3,Mid or Above Grade Level,86,28,,,,,,,Mid 3,Early 3,Mid 3,Mid 3
+204336,Brooks,Sofia,3,2026-2027,Oak Elementary (sample),Reading,1/12/2027,1/12/2027,414,Level K,3 or More Grade Levels Below,5,27,Level K,Level K,Level K,Level 1,Level K,Level K,,,,
+204336,Brooks,Sofia,3,2026-2027,Oak Elementary (sample),Math,1/20/2027,1/20/2027,448,Level 2,1 Grade Level Below,30,74,,,,,,,Level 2,Early 3,Early 3,Level 1
+204343,Bennett,Valeria,3,2026-2027,Oak Elementary (sample),Reading,1/17/2027,1/17/2027,466,Mid 3,Mid or Above Grade Level,52,6,Mid 3,Mid 3,Mid 3,Mid 3,Mid 3,Mid 3,,,,
+204343,Bennett,Valeria,3,2026-2027,Oak Elementary (sample),Math,1/17/2027,1/17/2027,469,Mid 3,Mid or Above Grade Level,56,4,,,,,,,Mid 3,Early 3,Mid 3,Mid 3
+204350,Young,Ava,3,2026-2027,Oak Elementary (sample),Reading,1/12/2027,1/12/2027,441,Level 2,1 Grade Level Below,22,33,Level 1,Level 1,Level 2,Level 2,Level 1,Level 1,,,,
+204350,Young,Ava,3,2026-2027,Oak Elementary (sample),Math,1/15/2027,1/15/2027,450,Level 2,1 Grade Level Below,33,32,,,,,,,Level 2,Level 1,Level 2,Level 1
+204357,Patel,Maya,3,2026-2027,Oak Elementary (sample),Reading,1/14/2027,1/14/2027,421,Level 1,2 Grade Levels Below,8,0,Level 1,Level 1,Level 2,Level 1,Level 1,Level 1,,,,
+204357,Patel,Maya,3,2026-2027,Oak Elementary (sample),Math,1/16/2027,1/16/2027,438,Level 2,1 Grade Level Below,19,68,,,,,,,Level 2,Level 2,Level 2,Level 2
+204364,James,Valeria,3,2026-2027,Oak Elementary (sample),Reading,1/13/2027,1/13/2027,499,Mid 3,Mid or Above Grade Level,88,52,Mid 3,Mid 3,Early 3,Mid 3,Mid 3,Mid 3,,,,
+204364,James,Valeria,3,2026-2027,Oak Elementary (sample),Math,1/13/2027,1/13/2027,480,Mid 3,Mid or Above Grade Level,71,46,,,,,,,Mid 3,Mid 3,Mid 3,Mid 3
+204371,Perez,Grace,3,2026-2027,Oak Elementary (sample),Reading,1/16/2027,1/16/2027,484,Mid 3,Mid or Above Grade Level,75,45,Mid 3,Mid 3,Early 3,Mid 3,Early 3,Mid 3,,,,
+204371,Perez,Grace,3,2026-2027,Oak Elementary (sample),Math,1/14/2027,1/14/2027,483,Mid 3,Mid or Above Grade Level,74,27,,,,,,,Early 3,Mid 3,Early 3,Mid 3
+204378,Garcia,Alejandro,3,2026-2027,Oak Elementary (sample),Reading,1/19/2027,1/19/2027,492,Mid 3,Mid or Above Grade Level,82,54,Early 3,Mid 3,Mid 3,Mid 3,Mid 3,Mid 3,,,,
+204378,Garcia,Alejandro,3,2026-2027,Oak Elementary (sample),Math,1/15/2027,1/15/2027,446,Level 2,1 Grade Level Below,28,33,,,,,,,Level 2,Level 2,Level 2,Level 2
+204385,Reed,Hana,3,2026-2027,Oak Elementary (sample),Reading,1/12/2027,1/12/2027,450,Level 2,1 Grade Level Below,32,30,Level 2,Early 3,Level 2,Level 2,Level 2,Level 2,,,,
+204385,Reed,Hana,3,2026-2027,Oak Elementary (sample),Math,1/20/2027,1/20/2027,458,Early 3,Early On Grade Level,42,90,,,,,,,Mid 3,Mid 3,Mid 3,Mid 3
+204392,Young,Daniel,3,2026-2027,Oak Elementary (sample),Reading,1/12/2027,1/12/2027,444,Level 2,1 Grade Level Below,25,39,Level 2,Early 3,Level 2,Level 2,Level 1,Early 3,,,,
+204392,Young,Daniel,3,2026-2027,Oak Elementary (sample),Math,1/15/2027,1/15/2027,464,Mid 3,Mid or Above Grade Level,50,32,,,,,,,Mid 3,Mid 3,Mid 3,Early 3
+204399,Diaz,Anika,3,2026-2027,Oak Elementary (sample),Reading,1/16/2027,1/16/2027,460,Early 3,Early On Grade Level,45,60,Level 2,Mid 3,Mid 3,Early 3,Level 2,Early 3,,,,
+204399,Diaz,Anika,3,2026-2027,Oak Elementary (sample),Math,1/18/2027,1/18/2027,473,Mid 3,Mid or Above Grade Level,62,95,,,,,,,Early 3,Mid 3,Level 2,Early 3
+204406,Evans,Malik,3,2026-2027,Oak Elementary (sample),Reading,1/14/2027,1/14/2027,456,Early 3,Early On Grade Level,40,64,Level 2,Early 3,Level 2,Mid 3,Early 3,Early 3,,,,
+204406,Evans,Malik,3,2026-2027,Oak Elementary (sample),Math,1/15/2027,1/15/2027,440,Level 2,1 Grade Level Below,21,59,,,,,,,Level 1,Level 2,Level 2,Level 1
+204413,Stewart,Daniel,3,2026-2027,Oak Elementary (sample),Reading,1/18/2027,1/18/2027,471,Mid 3,Mid or Above Grade Level,59,39,Mid 3,Mid 3,Mid 3,Early 3,Early 3,Mid 3,,,,
+204413,Stewart,Daniel,3,2026-2027,Oak Elementary (sample),Math,1/19/2027,1/19/2027,450,Level 2,1 Grade Level Below,32,27,,,,,,,Level 1,Level 2,Level K,Level 1
+204420,Tran,Alejandro,3,2026-2027,Oak Elementary (sample),Reading,1/20/2027,1/20/2027,473,Mid 3,Mid or Above Grade Level,62,44,Mid 3,Mid 3,Mid 3,Mid 3,Mid 3,Mid 3,,,,
+204420,Tran,Alejandro,3,2026-2027,Oak Elementary (sample),Math,1/13/2027,1/13/2027,505,Mid 3,Mid or Above Grade Level,92,102,,,,,,,Mid 3,Mid 3,Mid 3,Mid 3
+204427,Ahmed,Rafael,5,2026-2027,Oak Elementary (sample),Reading,1/15/2027,1/15/2027,519,Early 5,Early On Grade Level,49,49,Mid 5,Mid 5,Early 5,Early 5,Early 5,Mid 5,,,,
+204427,Ahmed,Rafael,5,2026-2027,Oak Elementary (sample),Math,1/12/2027,1/12/2027,482,Level 3,2 Grade Levels Below,10,36,,,,,,,Level 2,Level 4,Level 2,Level 3
+204434,Roberts,Grace,5,2026-2027,Oak Elementary (sample),Reading,1/14/2027,1/14/2027,590,Mid 5,Mid or Above Grade Level,99,54,Mid 5,Mid 5,Mid 5,Mid 5,Mid 5,Mid 5,,,,
+204434,Roberts,Grace,5,2026-2027,Oak Elementary (sample),Math,1/13/2027,1/13/2027,593,Mid 5,Mid or Above Grade Level,99,67,,,,,,,Mid 5,Mid 5,Mid 5,Mid 5
+204441,Green,Maria,5,2026-2027,Oak Elementary (sample),Reading,1/18/2027,1/18/2027,529,Mid 5,Mid or Above Grade Level,62,0,Mid 5,Mid 5,Mid 5,Mid 5,Mid 5,Mid 5,,,,
+204441,Green,Maria,5,2026-2027,Oak Elementary (sample),Math,1/17/2027,1/17/2027,557,Mid 5,Mid or Above Grade Level,89,87,,,,,,,Mid 5,Mid 5,Mid 5,Mid 5
+204448,Morales,Deja,5,2026-2027,Oak Elementary (sample),Reading,1/16/2027,1/16/2027,455,Level 2,3 or More Grade Levels Below,2,12,Level 2,Level 2,Level 3,Level 2,Level 2,Level 2,,,,
+204448,Morales,Deja,5,2026-2027,Oak Elementary (sample),Math,1/20/2027,1/20/2027,504,Level 4,1 Grade Level Below,29,80,,,,,,,Level 4,Level 4,Level 4,Level 4
+204455,Roberts,Samuel,5,2026-2027,Oak Elementary (sample),Reading,1/15/2027,1/15/2027,537,Mid 5,Mid or Above Grade Level,71,48,Mid 5,Early 5,Mid 5,Mid 5,Mid 5,Mid 5,,,,
+204455,Roberts,Samuel,5,2026-2027,Oak Elementary (sample),Math,1/14/2027,1/14/2027,525,Mid 5,Mid or Above Grade Level,57,57,,,,,,,Early 5,Mid 5,Mid 5,Mid 5
+204462,Campbell,Mia,5,2026-2027,Oak Elementary (sample),Reading,1/15/2027,1/15/2027,535,Mid 5,Mid or Above Grade Level,69,48,Early 5,Mid 5,Mid 5,Mid 5,Mid 5,Mid 5,,,,
+204462,Campbell,Mia,5,2026-2027,Oak Elementary (sample),Math,1/13/2027,1/13/2027,539,Mid 5,Mid or Above Grade Level,73,57,,,,,,,Early 5,Early 5,Mid 5,Mid 5
+204469,Shah,Hana,5,2026-2027,Oak Elementary (sample),Reading,1/13/2027,1/13/2027,520,Mid 5,Mid or Above Grade Level,50,67,Mid 5,Mid 5,Mid 5,Early 5,Mid 5,Mid 5,,,,
+204469,Shah,Hana,5,2026-2027,Oak Elementary (sample),Math,1/13/2027,1/13/2027,520,Mid 5,Mid or Above Grade Level,51,66,,,,,,,Mid 5,Early 5,Early 5,Mid 5
+204476,Rivera,Aisha,5,2026-2027,Oak Elementary (sample),Reading,1/17/2027,1/17/2027,564,Mid 5,Mid or Above Grade Level,93,19,Mid 5,Mid 5,Mid 5,Mid 5,Mid 5,Mid 5,,,,
+204476,Rivera,Aisha,5,2026-2027,Oak Elementary (sample),Math,1/12/2027,1/12/2027,536,Mid 5,Mid or Above Grade Level,70,45,,,,,,,Mid 5,Mid 5,Mid 5,Early 5
+204483,Gomez,Adrian,5,2026-2027,Oak Elementary (sample),Reading,1/17/2027,1/17/2027,522,Mid 5,Mid or Above Grade Level,53,75,Mid 5,Mid 5,Mid 5,Mid 5,Early 5,Early 5,,,,
+204483,Gomez,Adrian,5,2026-2027,Oak Elementary (sample),Math,1/12/2027,1/12/2027,555,Mid 5,Mid or Above Grade Level,88,83,,,,,,,Early 5,Mid 5,Mid 5,Mid 5
+204490,Shah,Wei,5,2026-2027,Oak Elementary (sample),Reading,1/15/2027,1/15/2027,514,Early 5,Early On Grade Level,43,81,Early 5,Early 5,Early 5,Level 4,Early 5,Early 5,,,,
+204490,Shah,Wei,5,2026-2027,Oak Elementary (sample),Math,1/15/2027,1/15/2027,498,Level 4,1 Grade Level Below,23,19,,,,,,,Level 4,Early 5,Level 3,Level 4
+204497,Walker,Sara,5,2026-2027,Oak Elementary (sample),Reading,1/13/2027,1/13/2027,511,Early 5,Early On Grade Level,39,79,Mid 5,Mid 5,Early 5,Level 4,Early 5,Early 5,,,,
+204497,Walker,Sara,5,2026-2027,Oak Elementary (sample),Math,1/17/2027,1/17/2027,504,Level 4,1 Grade Level Below,30,24,,,,,,,Level 3,Level 4,Level 4,Level 4
+204504,Martinez,Jayden,5,2026-2027,Oak Elementary (sample),Reading,1/13/2027,1/13/2027,479,Level 3,2 Grade Levels Below,9,35,Level 3,Level 4,Level 4,Level 4,Level 3,Level 4,,,,
+204504,Martinez,Jayden,5,2026-2027,Oak Elementary (sample),Math,1/20/2027,1/20/2027,491,Level 3,2 Grade Levels Below,17,30,,,,,,,Level 4,Level 4,Level 2,Level 2
+204511,Harris,Olivia,5,2026-2027,Oak Elementary (sample),Reading,1/15/2027,1/15/2027,561,Mid 5,Mid or Above Grade Level,92,63,Mid 5,Mid 5,Mid 5,Mid 5,Mid 5,Mid 5,,,,
+204511,Harris,Olivia,5,2026-2027,Oak Elementary (sample),Math,1/18/2027,1/18/2027,570,Mid 5,Mid or Above Grade Level,95,56,,,,,,,Mid 5,Early 5,Mid 5,Mid 5
+204518,Turner,Luna,5,2026-2027,Oak Elementary (sample),Reading,1/20/2027,1/20/2027,574,Mid 5,Mid or Above Grade Level,96,27,Early 5,Early 5,Mid 5,Mid 5,Mid 5,Mid 5,,,,
+204518,Turner,Luna,5,2026-2027,Oak Elementary (sample),Math,1/18/2027,1/18/2027,569,Mid 5,Mid or Above Grade Level,95,38,,,,,,,Mid 5,Mid 5,Mid 5,Mid 5
+204525,Campbell,Jamal,5,2026-2027,Oak Elementary (sample),Reading,1/12/2027,1/12/2027,519,Early 5,Early On Grade Level,48,76,Early 5,Mid 5,Mid 5,Early 5,Level 4,Early 5,,,,
+204525,Campbell,Jamal,5,2026-2027,Oak Elementary (sample),Math,1/20/2027,1/20/2027,525,Mid 5,Mid or Above Grade Level,56,28,,,,,,,Early 5,Mid 5,Mid 5,Mid 5
+204532,Castillo,Jasmine,5,2026-2027,Oak Elementary (sample),Reading,1/15/2027,1/15/2027,554,Mid 5,Mid or Above Grade Level,87,59,Mid 5,Early 5,Early 5,Mid 5,Mid 5,Early 5,,,,
+204532,Castillo,Jasmine,5,2026-2027,Oak Elementary (sample),Math,1/18/2027,1/18/2027,564,Mid 5,Mid or Above Grade Level,93,45,,,,,,,Mid 5,Mid 5,Mid 5,Mid 5
+204539,James,Wei,5,2026-2027,Oak Elementary (sample),Reading,1/16/2027,1/16/2027,470,Level 2,3 or More Grade Levels Below,5,50,Level 3,Level 2,Level 2,Level 3,Level 2,Level 2,,,,
+204539,James,Wei,5,2026-2027,Oak Elementary (sample),Math,1/15/2027,1/15/2027,498,Level 4,1 Grade Level Below,23,17,,,,,,,Early 5,Level 4,Level 4,Level 4
+204546,Harris,Imani,5,2026-2027,Oak Elementary (sample),Reading,1/13/2027,1/13/2027,431,Level 2,3 or More Grade Levels Below,1,17,Level 2,Level 3,Level 2,Level 2,Level 2,Level 2,,,,
+204546,Harris,Imani,5,2026-2027,Oak Elementary (sample),Math,1/20/2027,1/20/2027,462,Level 2,3 or More Grade Levels Below,3,98,,,,,,,Level 2,Level 2,Level 2,Level 2
+204553,Hughes,Carlos,5,2026-2027,Oak Elementary (sample),Reading,1/15/2027,1/15/2027,504,Level 4,1 Grade Level Below,30,26,Level 4,Level 4,Level 4,Level 4,Level 4,Level 4,,,,
+204553,Hughes,Carlos,5,2026-2027,Oak Elementary (sample),Math,1/12/2027,1/12/2027,521,Mid 5,Mid or Above Grade Level,51,45,,,,,,,Mid 5,Mid 5,Mid 5,Mid 5
+204560,Garcia,Chloe,5,2026-2027,Oak Elementary (sample),Reading,1/15/2027,1/15/2027,481,Level 3,2 Grade Levels Below,10,33,Level 3,Level 2,Level 2,Level 3,Level 3,Level 2,,,,
+204560,Garcia,Chloe,5,2026-2027,Oak Elementary (sample),Math,1/13/2027,1/13/2027,514,Early 5,Early On Grade Level,42,43,,,,,,,Mid 5,Early 5,Level 4,Level 4
+204567,Bennett,Javier,5,2026-2027,Oak Elementary (sample),Reading,1/18/2027,1/18/2027,581,Mid 5,Mid or Above Grade Level,98,70,Mid 5,Mid 5,Mid 5,Early 5,Mid 5,Mid 5,,,,
+204567,Bennett,Javier,5,2026-2027,Oak Elementary (sample),Math,1/17/2027,1/17/2027,567,Mid 5,Mid or Above Grade Level,94,25,,,,,,,Early 5,Early 5,Mid 5,Mid 5
+204574,Lee,Isabella,5,2026-2027,Oak Elementary (sample),Reading,1/17/2027,1/17/2027,556,Mid 5,Mid or Above Grade Level,88,49,Mid 5,Mid 5,Mid 5,Mid 5,Early 5,Mid 5,,,,
+204574,Lee,Isabella,5,2026-2027,Oak Elementary (sample),Math,1/18/2027,1/18/2027,542,Mid 5,Mid or Above Grade Level,76,30,,,,,,,Mid 5,Mid 5,Mid 5,Mid 5
+204581,Ellis,Brianna,5,2026-2027,Oak Elementary (sample),Reading,1/13/2027,1/13/2027,551,Mid 5,Mid or Above Grade Level,85,18,Mid 5,Mid 5,Mid 5,Mid 5,Mid 5,Early 5,,,,
+204581,Ellis,Brianna,5,2026-2027,Oak Elementary (sample),Math,1/13/2027,1/13/2027,536,Mid 5,Mid or Above Grade Level,70,77,,,,,,,Mid 5,Mid 5,Early 5,Mid 5
+204588,Phillips,Gabriel,5,2026-2027,Oak Elementary (sample),Reading,1/19/2027,1/19/2027,535,Mid 5,Mid or Above Grade Level,69,15,Mid 5,Mid 5,Mid 5,Early 5,Mid 5,Mid 5,,,,
+204588,Phillips,Gabriel,5,2026-2027,Oak Elementary (sample),Math,1/20/2027,1/20/2027,523,Mid 5,Mid or Above Grade Level,53,18,,,,,,,Mid 5,Mid 5,Mid 5,Mid 5
+299991,Newcomb,Jordan,K,2026-2027,Oak Elementary (sample),Math,1/13/2027,1/13/2027,395,Mid K,Mid or Above Grade Level,69,42,,,,,,,Early K,Early K,Mid K,Mid K
+2040210,Evans,Ava,K,2026-2027,Oak Elementary (sample),Math,1/16/2027,1/16/2027,361,Emerging K,Emerging K,26,26,,,,,,,Early K,Level K,Level K,Level K

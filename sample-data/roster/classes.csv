@@ -1,0 +1,7 @@
+sourcedId,status,dateLastModified,title,grades,courseSourcedId,classCode,classType,location,schoolSourcedId,termSourcedIds,subjects,subjectCodes,periods
+c-k-patel,active,2026-08-01,Kindergarten - Patel,KG,course-c-k-patel,C-K-PATEL,homeroom,,org-oak,term-2627,Homeroom,,
+c-1-kim,active,2026-08-01,Grade 1 - Kim,01,course-c-1-kim,C-1-KIM,homeroom,,org-oak,term-2627,Homeroom,,
+c-3-chen,active,2026-08-01,Grade 3 - Chen,03,course-c-3-chen,C-3-CHEN,homeroom,,org-oak,term-2627,Homeroom,,
+c-5-rivera,active,2026-08-01,Grade 5 - Rivera,05,course-c-5-rivera,C-5-RIVERA,homeroom,,org-oak,term-2627,Homeroom,,
+c-8-delgado-2,active,2026-08-01,ELA 8 - Period 2 - Delgado,08,course-c-8-delgado-2,C-8-DELGADO-2,scheduled,,org-ridge,term-2627,English Language Arts,,
+c-7-okafor-4,active,2026-08-01,Math 7 - Period 4 - Okafor,07,course-c-7-okafor-4,C-7-OKAFOR-4,scheduled,,org-ridge,term-2627,Mathematics,,

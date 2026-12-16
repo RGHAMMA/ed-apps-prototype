@@ -1,0 +1,17 @@
+# Run on one Ubuntu server: docker compose up -d
+# Put HTTPS in front of it (see deploy/Caddyfile). Settings go in .env (see .env.example).
+services:
+  edapps:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      HOST: 0.0.0.0
+      DATA_DIR: /data
+      TRUST_PROXY: "1"
+    ports:
+      - "127.0.0.1:3001:3001"
+    volumes:
+      - edapps-data:/data
+volumes:
+  edapps-data:
